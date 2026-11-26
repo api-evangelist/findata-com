@@ -88,18 +88,25 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [FinData Agentic Access](https://apis.io/agentic-access/findata-com/findata-com-agentic-access/)
 
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Findata Com Context](https://apis.io/jsonld/findata-com/findata-com-context/)
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
 
 - [FinData API Rules](https://apis.io/rules/findata-com/findata-com-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [FinData Authentication](https://apis.io/security/findata-com/findata-com-authentication/)
 - [FinData Domain Security](https://apis.io/security/findata-com/findata-com-domain-security/)
+- [FinData Vulnerability Disclosure](https://apis.io/security/findata-com/findata-com-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
@@ -122,21 +129,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://findata.com/pricing)
 - [Support](https://help.findata.com/)
 - [Blog](https://blog.findata.com/)
+- [Security](https://findata.com/security.html)
+- [Privacy policy](https://findata.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 46.5** — developing · rubric 0.27.0 · scored 2026-11-13
+**Kin Score 55.4** — strong · rubric 0.28.0 · scored 2026-11-26
 
 | Facet | Score |
 |---|---|
-| Discoverability | 62.5 |
-| Contract quality | 45.0 |
+| Discoverability | 76.8 |
+| Contract quality | 48.6 |
 | Contract governance | 79.1 |
-| Operational transparency | 0.0 |
-| Developer ergonomics | 38.1 |
-| Access clarity | 52.1 |
+| Operational transparency | 31.0 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 50.6 |
 
-**Agent readiness 37.2** — agent-ready
+**Agent readiness 53.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -146,24 +155,24 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | documented (partial credit) |
 | Auth Clarity | negotiable (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
-| Rate Limit Signal | — |
+| Rate Limit Signal | verified |
 | Event Surface Described | — |
 | Agent Skills | — |
-| Well Known Catalog | — |
+| Well Known Catalog | yes |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | documented (partial credit) |
-| Protected Resource Metadata | — |
+| Protected Resource Metadata | verified |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
 
-**Regulatory alignment 30.6** — Securities & Market Data
+**Regulatory alignment 39.8** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/findata-com/](https://apis.io/providers/findata-com/).
 
